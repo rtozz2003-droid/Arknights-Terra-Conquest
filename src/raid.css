@@ -1,0 +1,109 @@
+.front .command section{margin-top:5.4vh}
+button.raid-entry{
+  width:100%;isolation:isolate;position:relative;overflow:hidden;
+  min-height:3.28em;justify-content:flex-start;padding:.46em 1.18em;gap:1em;
+  background:linear-gradient(105deg,#103944f7,#105166e8 65%,#10293be6);
+  border:1px solid #70ffec59;border-left:3px solid #69f5df
+}
+.raid-entry:before{content:"";position:absolute;inset:-70% -7% -70% 42%;z-index:-1;
+  transform:rotate(-18deg) scaleX(1.6);background:repeating-radial-gradient(ellipse at center,transparent 0 6px,#74f9ef1c 7px,transparent 8px 11px)}
+.raid-entry .seal{width:2em;height:2em;color:#8afbee}
+.raid-entry b{letter-spacing:.09em;font-size:1.15em}
+.raid-entry span{font-size:.89em;color:#a3ede7;letter-spacing:.09em}
+.raid-entry .ico{margin-left:auto}
+.raid-entry:hover{filter:brightness(1.22)}
+.panel.raid-panel{width:min(100%,66em);border-color:#76f3e5;animation:none}
+.raid-panel .panelhead{background:linear-gradient(104deg,#154556,#142838)}
+.raid-panel .panelhead small{color:#7bf5e8}
+.raid-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:1.5em}
+.raid-grid h3{display:flex;align-items:center;justify-content:space-between;gap:.55em;letter-spacing:.08em}
+.raid-grid h3 small{font-size:.75em;letter-spacing:.05em}
+.raid-grid .chart{padding:1em 1.32em;display:grid;grid-template-rows:auto 1fr auto;align-items:center;
+  background:linear-gradient(#94f5ff0b 1px,transparent 1px) center/1.8em 1.8em,
+    linear-gradient(90deg,#94f5ff0b 1px,transparent 1px) center/1.8em 1.8em,radial-gradient(ellipse,#16384a,#071925);
+  border:1px solid #89ecec36}
+.chart .mini{width:100%;height:min(35vh,20.5em);max-height:none;filter:drop-shadow(0 .35em 0 #062232)}
+.chart>div{display:flex;gap:1.2em;justify-content:center;color:#94fff3;font-weight:700;font-size:.93em}
+.chart span:nth-child(2){color:#ff9c86}.chart span:nth-child(3){color:#ffba3e}
+.raid-grid .brief{display:grid;align-content:center;gap:.72em}
+.raid-grid .brief p{line-height:1.68;font-size:.95em;color:#c2d6da}
+.raid-grid .brief p.lethal{color:#ff9e85}
+.raid-factions,.raid-levels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.42em}
+.raid-grid button{padding:.68em .18em;white-space:nowrap}
+.raid-factions button{flex-direction:column;gap:.28em;background:#203444;border:1px solid #b7cfdf33}
+.raid-factions button.picked{background:linear-gradient(145deg,#1d6068,#16414c);border:1px solid #71fce6;box-shadow:inset 0 -3px #71fce6}
+.raid-factions button.picked small{color:#86ffeb}
+.raid-factions .seal{width:2.5em;height:2.5em}
+.raid-factions .picked .seal{color:#acfff4}
+.raid-levels .active small{color:inherit}
+.raid-levels button.active:disabled{opacity:1;filter:none}
+.raid-levels button.active:last-child{border-color:#ff835e;color:#ffad91;background:#552d2f}
+.raid-stats{display:flex;gap:1em;background:#0b1c27;padding:.6em .9em;justify-content:space-between;font-size:.93em;color:#bfced4}
+.raid-stats b{color:var(--hot);white-space:nowrap}
+.raid-note{font-size:.92em;color:#9ed8dc;margin-top:1.2em}
+.raid-panel footer button{white-space:nowrap}
+.bar.coalition .side{gap:.85em}
+.fleet-health{display:grid;grid-template-columns:auto auto;gap:.18em .97em}
+.bar .fleet-health span,.bar .sea-status span,.bar .sea-status b{font-size:.96em;line-height:1.35;white-space:nowrap}
+.bar .fleet-health strong{font-size:1em;color:#d6e4e9;letter-spacing:0}
+.bar .fleet-health i{display:inline-block;background:#ffffff10;font-size:.89em;padding:.035em .35em;margin-right:.48em;font-style:normal;color:#aeebcd}
+.bar .fleet-health .current i{background:var(--hot);color:#0b1a2b}
+.sea-status{text-align:right;display:grid}
+.bar .sea-status b{color:#adfff4;letter-spacing:.075em}
+.life.fort small{color:#a8fffa;background:#132548}
+.report.coalition-report section:nth-child(even){border-color:#6bfabe}
+.report.coalition-report section:last-child{grid-column:1/-1;border-color:coral}
+@media(max-width:1120px){
+  .bar.coalition .round{padding-inline:1.18em}
+  .bar.coalition .side{padding-inline:.65em;gap:.58em}
+  .bar.coalition .fleet-health{column-gap:.65em;font-size:.92em}
+}
+@media(max-width:940px){
+  .bar.coalition .fleet-health strong{display:none}
+}
+@media(max-width:660px){
+  .bar.coalition .round,.bar.coalition .side{padding-inline:.33em;gap:.25em}
+  .bar.coalition .fleet-health{column-gap:.4em}
+  .bar.coalition .fleet-health i{margin-right:.18em;padding-inline:.18em}
+  .bar.coalition .sea-status{font-size:.94em}
+  .raid-grid{grid-template-columns:1fr;gap:.84em}
+  .raid-grid .chart{padding:.57em .82em}
+  .raid-grid .chart .mini{height:clamp(8em,19vh,15em);margin-block:.15em}
+  .raid-grid .brief{gap:.55em}
+  .raid-grid .raid-stats{gap:.34em;padding:.52em .48em;font-size:.87em}
+  .raid-factions button{gap:.12em;padding:.42em 0}
+  .raid-factions .seal{height:2.05em;width:2.05em}
+  .raid-note{margin-top:.78em}
+  .raid-panel footer button{gap:.26em}
+  .panel .raid-entry{padding-inline:.65em;gap:.55em}
+  .panel .raid-entry span{letter-spacing:0}
+}
+@media(max-width:389px){
+  .panel.raid-panel footer button{font-size:.94em;padding-inline:.6em}
+  .panel.raid-panel footer .ico{display:none}
+  .bar.coalition .red .ib{display:none}
+  .bar.coalition .fleet-health{font-size:.88em}
+}
+@media(orientation:portrait){
+  .front .command section{margin-top:0}
+  .front .command .raid-entry{min-height:2.85em;padding-block:.32em}
+  .front .command .raid-entry .seal{height:1.67em}
+  .front aside.factions{bottom:calc(35.4% + var(--safeB))}
+  .front .command .resume{bottom:calc(100% + 14.8vh)}
+}
+@media(orientation:portrait) and (max-height:710px){
+  .front aside.factions{bottom:calc(38% + var(--safeB))}
+  .front .command .resume{bottom:calc(100% + 16.3vh)}
+}
+@media(orientation:landscape) and (max-height:600px){
+  .front .command section{margin-top:2vh}
+  .front .command .raid-entry{min-height:2.75em;padding-block:.22em;gap:.64em}
+  .front .command .raid-entry .seal{height:1.62em}
+  .raid-grid{gap:1em;grid-template-columns:1fr 1.42fr;font-size:.96em}
+  .raid-grid .brief{gap:.33em}
+  .raid-grid button{padding:.32em .08em;gap:.15em}
+  .raid-grid .raid-factions .seal{height:1.75em}
+  .raid-grid .chart .mini{height:42vh}
+  .raid-grid .brief p{line-height:1.36}
+  .raid-note{margin-top:.56em}
+}

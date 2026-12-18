@@ -1,0 +1,17 @@
+@import './game.css';
+
+.round:has(#turnClock:not([hidden])) small{display:none}
+#turnClock{min-width:2.65em;padding:.28em .15em;border-radius:3px;background:#183b4c;color:#8bf4ff;font-size:.92em;font-variant-numeric:tabular-nums;font-weight:800;text-align:center;line-height:1.1}
+#turnClock.urgent{background:#ac3925;color:#fff}
+.rooms{margin-top:1em}
+.rooms button{width:100%;justify-content:space-between;margin-bottom:.48em}
+.squad-choice,.room-wait{display:flex;gap:1em;align-items:center;border-bottom:1px solid var(--line);padding-bottom:1em}
+.squad-choice .seal{width:3em;height:3em;color:var(--aqua)}
+.squad-choice b{display:block;font-size:1.12em}
+.squad-choice button{margin-left:auto}
+.room-wait{margin-bottom:1em}
+.room-wait b{color:var(--hot);font-size:1.67em}
+@media(max-width:575px){
+  .squad-choice{gap:.5em}
+  .squad-choice button{padding-inline:.58em}
+}

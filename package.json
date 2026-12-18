@@ -1,0 +1,37 @@
+{
+  "name": "terra-conquest",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npm run build && npm start",
+    "start": "node server.mjs",
+    "build": "node tools/build.mjs",
+    "build:server": "node tools/build-server.mjs",
+    "build:xmeta": "node tools/build.mjs --xmeta",
+    "build:solo": "node tools/build.mjs --solo",
+    "xmeta:claim": "node tools/xmeta-claim.mjs",
+    "docs:roster": "node tools/roster-guide.mjs",
+    "test": "node --test tests/*.mjs",
+    "test:server": "node tools/server-smoke.mjs",
+    "test:xmeta": "node tools/build.mjs --xmeta --fixture && node tools/xmeta-smoke.mjs",
+    "test:webrtc": "node tests/xmeta-rooms.mjs --browser",
+    "test:solo": "node tools/solo-smoke.mjs",
+    "test:lineup": "node tools/lineup-smoke.mjs",
+    "test:skin": "node tools/skin-smoke.mjs",
+    "test:sound": "node tools/sound-smoke.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0",
+    "fflate": "0.8.2"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "playwright-core": "1.56.1"
+  },
+  "description": "泰拉争霸 · 浏览器六角战棋，支持独立房间服务器和 XMETA / WebRTC",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.12"
+  }
+}
